@@ -2,10 +2,15 @@
 
 | Ressource | Auteur | Source | Licence | Modifications |
 |---|---|---|---|---|
+| Godot Engine 4.7.2 (avec Jolt Physics et les bibliothèques citées dans `licenses.txt`) | Juan Linietsky, Ariel Manzur et contributeurs | https://godotengine.org | MIT (composants : voir `licenses.txt`) | Aucune |
 | GUT 9.7.1 (tests, non inclus dans l'export) | Butch Wesley | https://github.com/bitwes/Gut | MIT | Aucune |
 | Godot XR Tools 4.5.2 | Bastiaan Olij et contributeurs | https://github.com/GodotVR/godot-xr-tools | MIT (mains : CC0, Miodrag Sejic, non incluses dans l'export) | Aucune |
 | Sons (`assets/audio/`) | Créés pour ce projet | `assets_src/audio/make_sounds.py` | CC0 | Sans objet |
 | Icône (`assets/icons/`) | Créée pour ce projet | `assets_src/icons/make_icons.py` | CC0 | Sans objet |
+| Logo StructIoT (`assets/images/logo_structiot.png`, original dans `assets_src/images/`) | StructIoT | Fourni par la propriétaire du projet | Propriété de StructIoT, utilisé avec son accord (non libre) | Version claire réduite à 360 px de large |
+| Données de chimie (`data/`) | Sources citées dans chaque fichier (CODATA, CIAAW, NIST, Wikipédia…) | Voir le champ `source` | Faits scientifiques, sans reprise de texte | Valeurs arrondies ou converties |
+
+Les crédits courts sont aussi affichés dans le jeu (menu « Expériences » > « Crédits ») ; la version publiée joint `licenses.txt`.
 
 
 ===== Godot XR Tools =====

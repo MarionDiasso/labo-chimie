@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1796212455|2533523';
+const CACHE_VERSION = '1796218681|2141915';
 /** @type {string} */
 const CACHE_PREFIX = 'Labo de chimie-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
