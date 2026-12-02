@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1796207342|2028090';
+const CACHE_VERSION = '1796212455|2533523';
 /** @type {string} */
 const CACHE_PREFIX = 'Labo de chimie-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
@@ -21,7 +21,13 @@ const CACHEABLE_FILES = ["index.wasm","index.pck"];
 const FULL_CACHE = CACHED_FILES.concat(CACHEABLE_FILES);
 
 self.addEventListener('install', (event) => {
-	event.waitUntil(caches.open(CACHE_NAME).then((cache) => cache.addAll(FULL_CACHE.map((name) => new Request(name, { cache: 'reload' })))));
+	event.waitUntil(caches.open(CACHE_NAME).then((cache) => Promise.all(FULL_CACHE.map(async (name) => {
+		const response = await fetch(`${name}?v=${encodeURIComponent(CACHE_VERSION)}`);
+		if (!response.ok) {
+			throw new Error(`${name} : ${response.status}`);
+		}
+		await cache.put(name, response);
+	}))));
 });
 
 self.addEventListener('activate', (event) => {
